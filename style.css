@@ -458,3 +458,23 @@ MOBILE
   }
 
 }
+/* =========================
+FOOTER MOBILE
+========================= */
+
+@media (max-width: 768px) {
+
+  .site-footer {
+    padding: 45px 20px 25px;
+  }
+
+  .footer-nav {
+    gap: 18px 25px;
+    margin-bottom: 30px;
+  }
+
+  .footer-nav a {
+    font-size: 11px;
+  }
+
+}
