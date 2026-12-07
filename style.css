@@ -31,9 +31,10 @@ HEADER
 ========================= */
 
 .site-header {
+  position: relative;
   width: 100%;
   min-height: 76px;
-  padding: 16px 5%;
+  padding: 12px 5%;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -43,9 +44,20 @@ HEADER
 
 .symbol-logo img {
   display: block;
-  width: 36px;
-  height: 36px;
+  width: 48px;
+  height: 48px;
   object-fit: contain;
+}
+
+.header-name {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  color: var(--navy);
+  font-size: 18px;
+  font-weight: 500;
+  letter-spacing: 4px;
+  white-space: nowrap;
 }
 
 .main-nav {
@@ -262,20 +274,47 @@ img {
 }
 
 /* =========================
+X LOGO
+========================= */
+
+.x-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
+.x-link img {
+  display: block;
+  width: 32px;
+  height: 32px;
+}
+
+.x-link:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+
+/* =========================
 MOBILE
 ========================= */
 
 @media (max-width: 768px) {
 
   .site-header {
-    position: relative;
     min-height: 68px;
     padding: 12px 20px;
   }
 
   .symbol-logo img {
-    width: 34px;
-    height: 34px;
+    width: 44px;
+    height: 44px;
+  }
+
+  .header-name {
+    font-size: 15px;
+    letter-spacing: 3px;
   }
 
   .menu-toggle {
@@ -332,18 +371,4 @@ MOBILE
   .content-section h2 {
     font-size: 21px;
   }
-}
-
-/* Xロゴのリンク */
-.x-link {
-  display: inline-block;
-  text-decoration: none;
-  border: none;
-  outline: none;
-}
-
-.x-link img {
-  display: block;
-  width: 32px;
-  height: 32px;
 }
