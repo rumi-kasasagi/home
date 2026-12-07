@@ -194,10 +194,6 @@ CONTENT SECTIONS
   text-align: center;
 }
 
-.content-section:nth-of-type(even) {
-  background: #f3f8fc;
-}
-
 .section-label {
   margin-bottom: 12px;
   color: #91abc5;
