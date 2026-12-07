@@ -508,27 +508,27 @@ SECTION DECORATION
   padding-top: 125px;
 }
 
-/* ゴールドの横線 */
+/* ゴールドライン */
 #link::before {
   content: "";
   position: absolute;
   top: 0;
   left: 50%;
   transform: translateX(-50%);
-  width: 120px;
-  height: 1px;
+  width: 180px;
+  height: 1.5px;
   background: var(--gold);
 }
 
-/* 中央のダイヤモンド */
+/* ダイヤモンド */
 #link::after {
   content: "";
   position: absolute;
-  top: -3px;
+  top: -4px;
   left: 50%;
   transform: translateX(-50%) rotate(45deg);
-  width: 7px;
-  height: 7px;
+  width: 10px;
+  height: 10px;
   background: var(--gold);
 }
 
