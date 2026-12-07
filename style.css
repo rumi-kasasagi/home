@@ -296,11 +296,16 @@ FOOTER
   opacity: .75;
 }
 
-.site-footer p {
-  margin: 0 0 18px;
-  font-family: Georgia, serif;
-  font-size: 15px;
-  letter-spacing: 4px;
+.footer-logo {
+  margin-bottom: 18px;
+}
+
+.footer-logo img {
+  display: block;
+  width: 180px;
+  height: auto;
+  margin: 0 auto;
+  object-fit: contain;
 }
 
 .site-footer small {
