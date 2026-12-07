@@ -88,7 +88,7 @@ MAIN VISUAL
 ========================= */
 
 .hero {
-  min-height: 700px;
+  min-height: 680px;
   padding: 0 23%;
   display: flex;
   align-items: stretch;
@@ -188,6 +188,7 @@ MAIN VISUAL
   display: flex;
   justify-content: center;
   align-items: flex-end;
+  overflow: hidden;
 }
 
 .main-visual-image {
@@ -196,6 +197,8 @@ MAIN VISUAL
   height: 100%;
   object-fit: contain;
   object-position: center bottom;
+  transform: scale(1.08);
+  transform-origin: center bottom;
 }
 
 /* =========================
