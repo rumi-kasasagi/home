@@ -105,7 +105,6 @@ MAIN VISUAL
       #e4e8f7 100%
     );
 }
-
 .hero-content {
   width: 100%;
   margin: 0 auto;
@@ -142,6 +141,20 @@ MAIN VISUAL
   line-height: 2.2;
 }
 
+.hero-about-link {
+  display: inline-block;
+  margin-top: 22px;
+  color: var(--navy);
+  font-size: 14px;
+  letter-spacing: 2px;
+  text-decoration: none;
+  transition: color .3s, transform .3s;
+}
+
+.hero-about-link:hover {
+  color: #8baecb;
+  transform: translateX(4px);
+}
 .hero-links {
   display: flex;
   align-items: center;
@@ -170,7 +183,7 @@ MAIN VISUAL
 
 .hero-image {
   flex: 1;
-  height: 700px;
+  height: 760px;
   display: flex;
   justify-content: center;
   align-items: flex-end;
