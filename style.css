@@ -260,8 +260,9 @@ SOCIAL LINKS
 .social-links {
   display: flex;
   align-items: center;
-  justify-content: center;
-  gap: 28px;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  gap: 35px;
   margin-top: 25px;
 }
 
