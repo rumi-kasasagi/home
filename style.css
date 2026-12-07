@@ -497,39 +497,3 @@ HERO WAVE MOBILE
     clip-path: ellipse(55% 100% at 50% 100%);
   }
 }
-
-/* =========================
-SECTION DECORATION
-========================= */
-
-.news-section {
-  position: relative;
-  padding-bottom: 125px;
-}
-
-#link {
-  position: relative;
-  padding-top: 125px;
-}
-
-#link::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 120px;
-  height: 1px;
-  background: #d6c18a;
-}
-
-#link::after {
-  content: "";
-  position: absolute;
-  top: -3px;
-  left: 50%;
-  transform: translateX(-50%) rotate(45deg);
-  width: 7px;
-  height: 7px;
-  background: #d6c18a;
-}
