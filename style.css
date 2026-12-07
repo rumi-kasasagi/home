@@ -88,7 +88,7 @@ MAIN VISUAL
 ========================= */
 
 .hero {
-  min-height: 680px;
+  min-height: 600px;
   padding: 0 23%;
   display: flex;
   align-items: stretch;
