@@ -333,3 +333,17 @@ MOBILE
     font-size: 21px;
   }
 }
+
+/* Xロゴのリンク */
+.x-link {
+  display: inline-block;
+  text-decoration: none;
+  border: none;
+  outline: none;
+}
+
+.x-link img {
+  display: block;
+  width: 32px;
+  height: 32px;
+}
