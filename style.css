@@ -171,11 +171,12 @@ CONTENT SECTIONS
 }
 
 .section-label {
-  margin-bottom: 8px;
-  color: #91abc5;
+  margin-bottom: 25px;
+  color: var(--navy);
   font-family: Georgia, serif;
-  font-size: 13px;
-  letter-spacing: 4px;
+  font-size: 25px;
+  font-weight: 600;
+  letter-spacing: 3px;
 }
 
 .content-section h2 {
