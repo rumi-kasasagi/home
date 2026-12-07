@@ -170,7 +170,7 @@ CONTENT SECTIONS
   text-align: left;
 }
 
-.section-label {
+.content-section .section-label {
   margin-bottom: 25px;
   color: var(--navy);
   font-family: "Noto Sans JP", sans-serif;
