@@ -164,11 +164,12 @@ CONTENT SECTIONS
 
 .content-section {
   width: 100%;
-  max-width: 1400px;
+  max-width: none;
   margin: 0 auto;
   padding: 80px 15%;
   text-align: left;
 }
+
 .section-label {
   margin-bottom: 8px;
   color: #91abc5;
