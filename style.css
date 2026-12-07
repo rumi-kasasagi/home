@@ -85,8 +85,8 @@ MAIN VISUAL
 ========================= */
 
 .hero {
-  min-height: 650px;
-  padding: 50px 23%;
+  min-height: 700px;
+  padding: 50px 23% 0;
   display: flex;
   align-items: center;
   background:
@@ -107,14 +107,15 @@ MAIN VISUAL
   width: 100%;
   margin: 0 auto;
   display: flex;
-  align-items: center;
+  align-items: flex-end;
   justify-content: space-between;
-  gap: 40px;
+  gap: 20px;
 }
 
 .hero-introduction {
-  flex: 1;
+  flex: 0 0 42%;
   text-align: left;
+  align-self: center;
 }
 
 .hero-subtitle {
@@ -163,10 +164,10 @@ MAIN VISUAL
 
 .hero-image {
   flex: 1;
-  height: 580px;
+  height: 650px;
   display: flex;
   justify-content: center;
-  align-items: center;
+  align-items: flex-end;
 }
 
 .main-visual-image {
@@ -174,8 +175,9 @@ MAIN VISUAL
   width: 100%;
   height: 100%;
   object-fit: contain;
-  object-position: center;
+  object-position: center bottom;
 }
+
 /* =========================
 CONTENT SECTIONS
 ========================= */
