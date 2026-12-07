@@ -297,10 +297,12 @@ MOBILE
   }
 
   .header-name {
-    font-size: 15px;
-    letter-spacing: 3px;
-  }
-
+position: absolute;
+left: 50%;
+transform: translateX(-50%);
+font-size: 15px;
+letter-spacing: 3px;
+}
   .menu-toggle {
     display: block;
   }
