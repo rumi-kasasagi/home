@@ -42,6 +42,10 @@ HEADER
   border-bottom: 1px solid rgba(185,216,237,.35);
 }
 
+.symbol-logo {
+  justify-self: start;
+}
+
 .symbol-logo img {
   display: block;
   width: 62px;
