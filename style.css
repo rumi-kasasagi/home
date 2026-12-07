@@ -259,26 +259,34 @@ img {
 }
 
 /* =========================
-X LOGO
+SOCIAL LINKS
 ========================= */
 
-.x-link {
+.social-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+  margin-top: 25px;
+}
+
+.social-link {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  text-decoration: none;
+  transition: transform .3s, opacity .3s;
 }
 
-.x-link img {
+.social-link:hover {
+  transform: translateY(-3px);
+  opacity: .75;
+}
+
+.social-link img {
   display: block;
-  width: 32px;
-  height: 32px;
-}
-
-.x-link:focus-visible {
-  outline: 2px solid var(--blue);
-  outline-offset: 4px;
-  border-radius: 4px;
+  width: 36px;
+  height: 36px;
+  object-fit: contain;
 }
 
 /* =========================
