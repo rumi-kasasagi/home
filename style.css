@@ -174,7 +174,7 @@ CONTENT SECTIONS
   margin-bottom: 25px;
   color: var(--navy);
   font-family: Georgia, serif;
-  font-size: 25px;
+  font-size: 28px;
   font-weight: 600;
   letter-spacing: 3px;
 }
@@ -226,7 +226,7 @@ NEWS
 .news-item p {
   margin: 0;
   color: var(--text);
-  font-size: 15px;
+  font-size: 17px;
 }
 
 /* =========================
