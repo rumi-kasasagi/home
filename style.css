@@ -371,3 +371,45 @@ MOBILE
     font-size: 21px;
   }
 }
+
+/* NEWS */
+.news-section {
+background: #fafdff;
+}
+
+.news-list {
+max-width: 720px;
+margin: 35px auto 0;
+text-align: left;
+}
+
+.news-item {
+display: flex;
+align-items: center;
+gap: 35px;
+padding: 22px 15px;
+border-bottom: 1px solid rgba(185, 216, 237, .55);
+}
+
+.news-item time {
+flex-shrink: 0;
+color: #91abc5;
+font-family: Georgia, serif;
+font-size: 13px;
+letter-spacing: 1px;
+}
+
+.news-item p {
+margin: 0;
+color: var(--text);
+font-size: 14px;
+}
+
+@media (max-width: 600px) {
+.news-item {
+align-items: flex-start;
+flex-direction: column;
+gap: 8px;
+padding: 18px 10px;
+}
+}
