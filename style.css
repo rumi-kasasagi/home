@@ -144,25 +144,28 @@ MAIN VISUAL
 
 .hero-links {
   display: flex;
-  gap: 18px;
+  align-items: center;
+  gap: 22px;
   margin-top: 30px;
 }
 
 .hero-links a {
-  display: inline-block;
-  padding: 11px 28px;
-  border: 1px solid #b8ccdc;
-  border-radius: 30px;
-  color: var(--navy);
-  text-decoration: none;
-  font-size: 13px;
-  letter-spacing: 1px;
-  transition: .3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform .3s, opacity .3s;
 }
 
 .hero-links a:hover {
-  background: var(--navy);
-  color: white;
+  transform: translateY(-3px);
+  opacity: .7;
+}
+
+.hero-links img {
+  display: block;
+  width: 34px;
+  height: 34px;
+  object-fit: contain;
 }
 
 .hero-image {
