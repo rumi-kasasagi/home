@@ -188,24 +188,25 @@ CONTENT SECTIONS
 ========================= */
 
 .content-section {
-  max-width: 1000px;
+  width: 100%;
+  max-width: none;
   margin: 0 auto;
-  padding: 100px 30px;
-  text-align: center;
+  padding: 80px 5%;
+  text-align: left;
 }
 
 .section-label {
-  margin-bottom: 12px;
+  margin-bottom: 8px;
   color: #91abc5;
   font-family: Georgia, serif;
-  font-size: 12px;
+  font-size: 13px;
   letter-spacing: 4px;
 }
 
 .content-section h2 {
   margin-bottom: 30px;
   color: var(--navy);
-  font-size: 25px;
+  font-size: 28px;
   font-weight: 500;
   letter-spacing: 3px;
 }
