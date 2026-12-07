@@ -1,0 +1,88 @@
+/* =========================
+   KASASAGI RUMI OFFICIAL
+   ========================= */
+
+:root {
+  --navy: #263653;
+  --blue: #b9d8ed;
+  --light-blue: #eaf4fa;
+  --white: #fafdff;
+  --gold: #d6c18a;
+  --text: #35445c;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  color: var(--text);
+  font-family: "Noto Sans JP", sans-serif;
+  background: var(--white);
+}
+
+/* HEADER */
+
+.site-header {
+  width: 100%;
+  min-height: 76px;
+  padding: 16px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(255, 255, 255, 0.85);
+  border-bottom: 1px solid rgba(185, 216, 237, 0.5);
+}
+
+.symbol-logo {
+  color: var(--navy);
+  text-decoration: none;
+  font-family: Georgia, serif;
+  font-size: 18px;
+  letter-spacing: 3px;
+}
+
+.main-nav {
+  display: flex;
+  gap: 25px;
+}
+
+.main-nav a {
+  color: var(--navy);
+  text-decoration: none;
+  font-size: 11px;
+  letter-spacing: 2px;
+  transition: color 0.3s;
+}
+
+.main-nav a:hover {
+  color: #8baecb;
+}
+
+/* MAIN VISUAL */
+
+.hero {
+  position: relative;
+  min-height: 700px;
+  padding: 75px 20px 90px;
+  overflow: hidden;
+  text-align: center;
+  background:
+    radial-gradient(ellipse at 50% 35%, rgba(255,255,255,0.95), transparent 55%),
+    linear-gradient(135deg, #fafdff 0%, #eaf4fa 45%, #e4e8f7 100%);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.hero-subtitle {
+  margin-bottom: 30px;
