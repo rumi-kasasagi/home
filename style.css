@@ -272,8 +272,6 @@ FOOTER
   color: var(--navy);
 }
 
-/* FOOTER NAVIGATION */
-
 .footer-nav {
   display: flex;
   justify-content: center;
@@ -296,16 +294,12 @@ FOOTER
   opacity: .75;
 }
 
-/* FOOTER TITLE */
-
 .site-footer p {
   margin: 0 0 18px;
   font-family: Georgia, serif;
   font-size: 15px;
   letter-spacing: 4px;
 }
-
-/* COPYRIGHT */
 
 .site-footer small {
   color: #8295a9;
