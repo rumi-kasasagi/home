@@ -46,11 +46,7 @@
 
 <!-- MAIN VISUAL -->
 <section class="hero">
-  <div class="hero-decoration decoration-one">✦</div>
-  <div class="hero-decoration decoration-two">✧</div>
-  <div class="hero-decoration decoration-three">✦</div>
-
-  <div class="hero-content">
+    <div class="hero-content">
     <p class="hero-subtitle">WELCOME TO MY WORLD</p>
 
     <div class="hero-image">
@@ -151,6 +147,14 @@ mainNav.querySelectorAll("a").forEach(link => {
     menuToggle.setAttribute("aria-label", "メニューを開く");
   });
 });
+
+// 画像の右クリックメニューを無効化
+document.addEventListener("contextmenu", (event) => {
+  if (event.target.closest("img")) {
+    event.preventDefault();
+  }
+});
+
 </script>
   
 </body>
