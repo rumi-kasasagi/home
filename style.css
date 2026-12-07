@@ -107,13 +107,12 @@ MAIN VISUAL
 .hero::after {
   content: "";
   position: absolute;
-  bottom: 0;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 75px;
-  height: 1px;
-  background: #d6c18a;
-  opacity: .8;
+  left: -5%;
+  bottom: -1px;
+  width: 110%;
+  height: 65px;
+  background: #f3f8fc;
+  clip-path: ellipse(55% 100% at 50% 100%);
 }
 
 .hero-content {
