@@ -469,23 +469,14 @@ MOBILE
   }
 
 }
+
 /* =========================
-FOOTER MOBILE
+HERO WAVE MOBILE
 ========================= */
 
 @media (max-width: 768px) {
-
-  .site-footer {
-    padding: 45px 20px 25px;
+  .hero::after {
+    height: 65px;
+    clip-path: ellipse(55% 100% at 50% 100%);
   }
-
-  .footer-nav {
-    gap: 18px 25px;
-    margin-bottom: 30px;
-  }
-
-  .footer-nav a {
-    font-size: 11px;
-  }
-
 }
