@@ -110,9 +110,9 @@ MAIN VISUAL
   left: -5%;
   bottom: -1px;
   width: 110%;
-  height: 65px;
+  height: 45px;
   background: #f3f8fc;
-  clip-path: ellipse(55% 100% at 50% 100%);
+  clip-path: ellipse(70% 100% at 50% 100%);
 }
 
 .hero-content {
