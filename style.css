@@ -110,9 +110,8 @@ MAIN VISUAL
 .hero-subtitle {
   margin-bottom: 30px;
   color: #8ba5c0;
-  font-family: Georgia, serif;
-  font-size: 12px;
-  letter-spacing: 5px;
+  font-size: 16px;
+  letter-spacing: 3px;
 }
 
 .hero-image {
