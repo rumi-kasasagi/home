@@ -104,6 +104,18 @@ MAIN VISUAL
     );
 }
 
+.hero::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 75px;
+  height: 1px;
+  background: #d6c18a;
+  opacity: .8;
+}
+
 .hero-content {
   position: relative;
   max-width: 1000px;
@@ -199,7 +211,7 @@ NEWS
 ========================= */
 
 .news-section {
-  background: #fafdff;
+  background: #f3f8fc;
 }
 
 .news-list {
