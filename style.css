@@ -508,6 +508,7 @@ SECTION DECORATION
   padding-top: 125px;
 }
 
+/* ゴールドの横線 */
 #link::before {
   content: "";
   position: absolute;
@@ -516,9 +517,10 @@ SECTION DECORATION
   transform: translateX(-50%);
   width: 120px;
   height: 1px;
-  background: #d6c18a;
+  background: var(--gold);
 }
 
+/* 中央のダイヤモンド */
 #link::after {
   content: "";
   position: absolute;
@@ -527,5 +529,15 @@ SECTION DECORATION
   transform: translateX(-50%) rotate(45deg);
   width: 7px;
   height: 7px;
-  background: #d6c18a;
+  background: var(--gold);
+}
+
+@media (max-width: 768px) {
+  #link {
+    padding-top: 100px;
+  }
+
+  .news-section {
+    padding-bottom: 100px;
+  }
 }
