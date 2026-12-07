@@ -283,7 +283,10 @@ SOCIAL LINKS
   display: block;
   width: 36px;
   height: 36px;
+  max-width: 36px;
+  max-height: 36px;
   object-fit: contain;
+  flex-shrink: 0;
 }
 
 /* =========================
