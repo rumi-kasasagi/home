@@ -85,11 +85,10 @@ MAIN VISUAL
 ========================= */
 
 .hero {
-  position: relative;
-  min-height: 700px;
-  padding: 75px 20px 90px;
-  overflow: hidden;
-  text-align: center;
+  min-height: 650px;
+  padding: 50px 12%;
+  display: flex;
+  align-items: center;
   background:
     radial-gradient(
       ellipse at 50% 35%,
@@ -105,23 +104,67 @@ MAIN VISUAL
 }
 
 .hero-content {
-  position: relative;
-  max-width: 1000px;
+  width: 100%;
+  max-width: 1400px;
   margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.hero-introduction {
+  flex: 1;
+  text-align: left;
 }
 
 .hero-subtitle {
-  margin-bottom: 30px;
+  margin-bottom: 20px;
   color: #8ba5c0;
-  font-size: 16px;
+  font-size: 18px;
   letter-spacing: 3px;
 }
 
+.hero-introduction h1 {
+  margin: 0 0 25px;
+  color: var(--navy);
+  font-size: 38px;
+  font-weight: 500;
+  letter-spacing: 5px;
+}
+
+.hero-description {
+  color: var(--text);
+  font-size: 16px;
+  line-height: 2.2;
+}
+
+.hero-links {
+  display: flex;
+  gap: 18px;
+  margin-top: 30px;
+}
+
+.hero-links a {
+  display: inline-block;
+  padding: 11px 28px;
+  border: 1px solid #b8ccdc;
+  border-radius: 30px;
+  color: var(--navy);
+  text-decoration: none;
+  font-size: 13px;
+  letter-spacing: 1px;
+  transition: .3s;
+}
+
+.hero-links a:hover {
+  background: var(--navy);
+  color: white;
+}
+
 .hero-image {
-  width: 100%;
-  max-width: 420px;
-  height: 560px;
-  margin: 0 auto;
+  flex: 1;
+  height: 580px;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -132,32 +175,8 @@ MAIN VISUAL
   width: 100%;
   height: 100%;
   object-fit: contain;
-  object-position: center bottom;
+  object-position: center;
 }
-
-.hero-message {
-  margin: 25px 0;
-  font-size: 14px;
-  letter-spacing: 2px;
-}
-
-.hero-button {
-  display: inline-block;
-  padding: 13px 38px;
-  border: 1px solid #b8ccdc;
-  border-radius: 30px;
-  color: var(--navy);
-  text-decoration: none;
-  font-size: 11px;
-  letter-spacing: 2px;
-  transition: 0.3s;
-}
-
-.hero-button:hover {
-  background: var(--navy);
-  color: white;
-}
-
 /* =========================
 CONTENT SECTIONS
 ========================= */
